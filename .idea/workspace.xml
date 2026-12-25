@@ -4,32 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bf53d2b-7dce-4fa8-9b03-079a9f3d3764" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/project1testacademy.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/config/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/constants(API endpoints)/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/constants(API endpoints)/api_contants.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/payload_manager/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/payload_manager/payload_manager.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/verification/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/verification/common_verifications.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/wrapper/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/helpers(modules)/wrapper/api_requests_wrapper.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tests/crud/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tests/e2e/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tests/sample/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/tests/sample/test_sample.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/utils.py" afterDir="false" />
-    </list>
+    <list default="true" id="0bf53d2b-7dce-4fa8-9b03-079a9f3d3764" name="Changes" comment="comitting folder structure the framework" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -45,6 +20,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Sara-Nikoo/project1testacademy.git",
+    "accountId": "2c0f7a3f-6b14-436b-9533-29fe8fb83b4e"
+  }
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.000066329096276" />
@@ -152,9 +133,38 @@
       <option name="presentableId" value="Default" />
       <updated>1797762613779</updated>
     </task>
+    <task id="LOCAL-00001" summary="comitting folder structure the framework">
+      <option name="closed" value="true" />
+      <created>1798230469275</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798230469275</updated>
+    </task>
+    <task id="LOCAL-00002" summary="comitting folder structure the framework">
+      <option name="closed" value="true" />
+      <created>1798230554240</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798230554240</updated>
+    </task>
+    <task id="LOCAL-00003" summary="comitting folder structure the framework">
+      <option name="closed" value="true" />
+      <created>1798230575772</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798230575772</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="comitting folder structure the framework" />
+    <option name="LAST_COMMIT_MESSAGE" value="comitting folder structure the framework" />
   </component>
 </project>
